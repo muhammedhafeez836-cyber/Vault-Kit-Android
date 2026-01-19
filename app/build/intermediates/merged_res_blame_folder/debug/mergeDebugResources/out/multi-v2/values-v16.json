@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vaultkit.app-mergeDebugResources-74:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Arshad\\.gradle\\caches\\transforms-4\\cdae0cdc2f4be48637addc82afb6b8aa\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

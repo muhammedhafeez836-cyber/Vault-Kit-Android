@@ -1,0 +1,145 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.vaultkit"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+11-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:4:5-72
+11-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:4:22-69
+12
+13    <!-- suppress DeprecatedClassUsageInspection -->
+14    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+14-->[androidx.biometric:biometric:1.2.0-alpha05] C:\Users\Arshad\.gradle\caches\transforms-4\833aa0f931d67cc47c72a475bb9fc6b8\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:5-74
+14-->[androidx.biometric:biometric:1.2.0-alpha05] C:\Users\Arshad\.gradle\caches\transforms-4\833aa0f931d67cc47c72a475bb9fc6b8\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:22-71
+15
+16    <permission
+16-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+17        android:name="com.vaultkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.vaultkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:6:5-23:19
+23        android:name="com.vaultkit.VaultKitApp"
+23-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:7:9-36
+24        android:allowBackup="false"
+24-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:8:9-36
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.13.1] C:\Users\Arshad\.gradle\caches\transforms-4\7a8b6ac0a6eeaab030f60f6d4f087967\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@mipmap/ic_launcher"
+28-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:10:9-43
+29        android:label="@string/app_name"
+29-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:9:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:11:9-54
+31        android:supportsRtl="true"
+31-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:12:9-35
+32        android:theme="@style/Theme.VaultKit" >
+32-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:13:9-46
+33        <activity
+33-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:15:9-22:20
+34            android:name="com.vaultkit.MainActivity"
+34-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:16:13-41
+35            android:exported="true" >
+35-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:17:13-36
+36            <intent-filter>
+36-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:18:13-21:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:19:17-69
+37-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:19:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:20:17-77
+39-->E:\_APP Development\_Projects\Emergency Vault\VaultKit\app\src\main\AndroidManifest.xml:20:27-74
+40            </intent-filter>
+41        </activity>
+42
+43        <provider
+43-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+44            android:name="androidx.startup.InitializationProvider"
+44-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+45            android:authorities="com.vaultkit.androidx-startup"
+45-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+46            android:exported="false" >
+46-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+47            <meta-data
+47-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+48                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+48-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+49                android:value="androidx.startup" />
+49-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Arshad\.gradle\caches\transforms-4\7dabec3b88a467305fdeff2c8827d43d\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+50            <meta-data
+50-->[androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Arshad\.gradle\caches\transforms-4\f6e5837f48963a2776c171afaa368e41\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+51-->[androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Arshad\.gradle\caches\transforms-4\f6e5837f48963a2776c171afaa368e41\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:30:17-78
+52                android:value="androidx.startup" />
+52-->[androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Arshad\.gradle\caches\transforms-4\f6e5837f48963a2776c171afaa368e41\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:31:17-49
+53            <meta-data
+53-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+54-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+55                android:value="androidx.startup" />
+55-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+56        </provider>
+57
+58        <service
+58-->[androidx.room:room-runtime:2.6.1] C:\Users\Arshad\.gradle\caches\transforms-4\e61d942ccb3440270ac0fc9bcb28c937\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+59            android:name="androidx.room.MultiInstanceInvalidationService"
+59-->[androidx.room:room-runtime:2.6.1] C:\Users\Arshad\.gradle\caches\transforms-4\e61d942ccb3440270ac0fc9bcb28c937\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+60            android:directBootAware="true"
+60-->[androidx.room:room-runtime:2.6.1] C:\Users\Arshad\.gradle\caches\transforms-4\e61d942ccb3440270ac0fc9bcb28c937\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+61            android:exported="false" />
+61-->[androidx.room:room-runtime:2.6.1] C:\Users\Arshad\.gradle\caches\transforms-4\e61d942ccb3440270ac0fc9bcb28c937\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+62
+63        <receiver
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+64            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+65            android:directBootAware="false"
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+66            android:enabled="true"
+66-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+67            android:exported="true"
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+68            android:permission="android.permission.DUMP" >
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+69            <intent-filter>
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+70                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+71            </intent-filter>
+72            <intent-filter>
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+73                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+74            </intent-filter>
+75            <intent-filter>
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+76                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+77            </intent-filter>
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+79                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Arshad\.gradle\caches\transforms-4\1567b923051543f18d9a6be396d9c403\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+80            </intent-filter>
+81        </receiver>
+82    </application>
+83
+84</manifest>
